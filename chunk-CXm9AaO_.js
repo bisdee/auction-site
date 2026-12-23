@@ -1,0 +1,1 @@
+var t=[`FLAT`,`HOUSE`,`PLOT`,`SHOP`,`COMMERCIAL`,`INDUSTRIAL`,`AGRICULTURAL`,`OTHER`];var e=[`DRAFT`,`PUBLISHED`,`POSTPONED`,`CANCELLED`,`SOLD`,`ARCHIVED`];var r=[`PHYSICAL`,`SYMBOLIC`,`UNKNOWN`];var i=n=>n.charAt(0)+n.slice(1).toLowerCase();export{t as i,i as n,r,e as t};
